@@ -1,2 +1,2 @@
 Welcome to the demo wiki!
-![](somabankTitleBlue.png)
+![](https://github.com/takedasa0710/demo/blob/main/somabankTitleBlue.png)
